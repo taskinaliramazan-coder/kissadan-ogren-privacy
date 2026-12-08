@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kıssadan Öğren — Gizlilik Politikası / Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --surface-alt: #EFECE5;
+      --border: #E4DFD4;
+      --ink: #101E20;
+      --ink-muted: #5C6C6E;
+      --accent: #123C3F;
+      --accent-warm: #B68B45;
+      --accent-soft: rgba(18, 60, 63, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #091012;
+        --surface: #111C1F;
+        --surface-alt: #19272B;
+        --border: #233439;
+        --ink: #F2EFE9;
+        --ink-muted: #8FA0A3;
+        --accent: #4FA89E;
+        --accent-warm: #D9B675;
+        --accent-soft: rgba(79, 168, 158, 0.12);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-warm);
+      display: inline-block;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 600;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .meta {
+      font-size: 14px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+    }
+
+    .summary-pill {
+      margin-top: 18px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .summary-pill strong {
+      color: var(--accent);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .sec-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-warm);
+      letter-spacing: 0.05em;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 10px 20px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 14.5px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 520px) {
+      header, section.card {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="top-bar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>Kıssadan Öğren</span>
+        </div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')" type="button">Türkçe</button>
+          <button id="btn-en" class="lang-btn" onclick="setLang('en')" type="button">English</button>
+        </div>
+      </div>
+
+      <!-- TR HEADER -->
+      <div data-lang="tr">
+        <h1>Gizlilik Politikası</h1>
+        <div class="meta">
+          <span>Uygulama: <strong>Kıssadan Öğren</strong> (com.kissadanogren.app)</span>
+          <span>Son Güncelleme: <strong>8 Aralık 2026</strong></span>
+        </div>
+        <div class="summary-pill">
+          <strong>Kısa Özet:</strong> Kıssadan Öğren üyelik veya şifre istemez. Profiliniz, seçtiğiniz karakter, Kur'an yer imleriniz, tesbih kayıtlarınız ve uygulama tercihleriniz yalnızca sizin cihazınızda saklanır; bizim sunucularımıza gönderilmez.
+        </div>
+      </div>
+
+      <!-- EN HEADER -->
+      <div data-lang="en" class="hidden">
+        <h1>Privacy Policy</h1>
+        <div class="meta">
+          <span>App: <strong>Kıssadan Öğren</strong> (com.kissadanogren.app)</span>
+          <span>Last Updated: <strong>December 8, 2026</strong></span>
+        </div>
+        <div class="summary-pill">
+          <strong>Summary:</strong> Kıssadan Öğren does not require an account or login. Your profile name, avatar preference, Qur'an bookmarks, tasbih counts, and app settings are stored strictly on your device and are never uploaded to our servers.
+        </div>
+      </div>
+    </header>
+
+    <!-- TURKISH CONTENT -->
+    <main data-lang="tr">
+      <section class="card">
+        <h2><span class="sec-num">01</span> Kapsam ve Gizlilik İlkesi</h2>
+        <p>Bu Gizlilik Politikası, <strong>Kıssadan Öğren</strong> mobil uygulamasının (<code>com.kissadanogren.app</code>) kullanıcı verilerini nasıl işlediğini ve koruduğunu açıklar. Uygulamayı kullanarak bu politikada belirtilen esasları kabul etmiş sayılırsınız.</p>
+        <p>Kıssadan Öğren, kullanıcıların gizliliğine saygılı "önce cihaz içi" (local-first) bir mimariyle geliştirilmiştir. Ad-soyad, e-posta adresi, telefon numarası, kişi listesi veya fotoğraf galerisi gibi kişisel verileri toplamaz ve talep etmez.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">02</span> Cihazınızda Saklanan Veriler</h2>
+        <p>Uygulama deneyiminizi kişiselleştirmek için aşağıdaki veriler <strong>yalnızca telefonunuzun yerel hafızasında</strong> tutulur:</p>
+        <ul>
+          <li>İsteğe bağlı olarak belirlediğiniz hitap adı, karakter/avatar seçimi ve tema-görünüm tercihleri,</li>
+          <li>Kur'an-ı Kerim okuma yer imleri, hatim takibi, zikir/tesbih sayaçları, kaza namazı kayıtları ve İyilik Bahçem ilerlemesi,</li>
+          <li>Menzil &amp; Hikmet, Hikmet Kelimesi ve diğer eğitici oyunlara ait yerel puan ve istatistikler.</li>
+        </ul>
+        <p>Bu veriler hiçbir harici veritabanına aktarılmaz. Uygulamayı telefonunuzdan kaldırdığınızda veya cihaz ayarlarından uygulama verilerini temizlediğinizde tamamı kalıcı olarak silinir.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">03</span> Konum ve Sensör İzinleri</h2>
+        <p>Konum izni (yaklaşık veya hassas konum) yalnızca aşağıdaki işlevler için cihaz içi hesaplama amacıyla kullanılır:</p>
+        <ul>
+          <li>Bulunduğunuz şehre göre doğru namaz vakitlerinin ve imsakiyenin hesaplanması,</li>
+          <li>Kıble pusulası açısının ve Kâbe'ye olan mesafenin belirlenmesi (cihaz pusula sensörü ile birlikte),</li>
+          <li>Yakın Camiler ekranında çevrenizdeki camilerin gösterilmesi ve bir cami seçtiğinizde harita uygulamanızda yol tarifi başlatılması.</li>
+        </ul>
+        <p>Konum izni vermek zorunlu değildir; dilerseniz şehir seçiminizi manuel olarak yapabilirsiniz. Konum veriniz tarafımızca kaydedilmez, profil oluşturulmaz ve üçüncü taraflara satılmaz.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">04</span> Bildirimler ve Alarmlar</h2>
+        <p>Ezan vakti bildirimleri, vakit öncesi hatırlatıcılar ve ana ekran widget güncellemeleri cihazınızda yerel olarak zamanlanır. Bildirim izinlerini dilediğiniz zaman uygulama ayarlarından veya telefonunuzun sistem ayarlarından kapatabilirsiniz.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">05</span> Üçüncü Taraf Hizmetler ve Reklamlar</h2>
+        <p>Uygulama, ücretsiz olarak sunulabilmesi ve teknik kararlılığın sağlanması amacıyla aşağıdaki güvenilir hizmetlerle sınırlı biçimde etkileşime girebilir:</p>
+        <ul>
+          <li><strong>Google AdMob (Reklam Hizmeti):</strong> Uygulamanın belirli alanlarında reklam gösterimi etkinse, Google AdMob cihaz reklam kimliği (Advertising ID) ve temel etkileşim verilerini kendi <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> kapsamında işleyebilir. <em>Kur'an-ı Kerim, kıssa okuma, tesbih, kıble, dini soru-cevap, Huşu modu ve Çocuk Köşesi ekranlarında reklam gösterilmez.</em></li>
+          <li><strong>Harita Uygulamaları:</strong> Yakın Camiler bölümünde bir camiye yol tarifi istediğinizde cihazınızda yüklü Google Haritalar veya Apple Haritalar uygulaması açılır.</li>
+          <li><strong>İçerik Güncellemeleri ve Ses Akışı:</strong> Yeni kıssa, dini soru-cevap, kelime paketleri veya çevrim içi kâri ses dosyaları indirilirken yalnızca standart içerik isteği yapılır; kişisel kullanıcı bilgisi gönderilmez.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">06</span> Çocukların Gizliliği</h2>
+        <p>Kıssadan Öğren, 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel veri toplamaz. Uygulama içerisinde yer alan Çocuk Köşesi tamamen reklamsız ve güvenli eğitim içerikleriyle sunulur. Bir ebeveyn veya vasi olarak çocuğunuzun herhangi bir veri paylaştığını düşünüyorsanız bizimle iletişime geçebilirsiniz.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">07</span> Veri Güvenliği ve Haklarınız (KVKK &amp; GDPR)</h2>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Genel Veri Koruma Tüzüğü (GDPR) ilkelerine saygı duyuyoruz. Uygulama sunucularımızda tutulan bir kullanıcı hesabınız bulunmadığından verileriniz üzerinde tam kontrol doğrudan cihazınızdadır. Reklam kişiselleştirmesini Android/iOS cihazınızın <em>Gizlilik &rarr; Reklamlar</em> menüsünden dilediğiniz zaman kapatabilir veya reklam kimliğinizi sıfırlayabilirsiniz.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">08</span> Değişiklikler ve İletişim</h2>
+        <p>Bu gizlilik politikası gerektiğinde güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır ve üst kısımdaki "Son Güncelleme" tarihi yenilenir.</p>
+        <p>Gizlilik politikamız hakkında her türlü soru ve talebiniz için bize ulaşabilirsiniz:</p>
+        <div class="contact-box">
+          <strong>Geliştirici:</strong> Kıssadan Öğren / Ali Ramazan Taşkın<br />
+          <strong>E-posta:</strong> <a href="mailto:kissadaogren@gmail.com">kissadaogren@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ENGLISH CONTENT -->
+    <main data-lang="en" class="hidden">
+      <section class="card">
+        <h2><span class="sec-num">01</span> Scope &amp; Privacy Commitment</h2>
+        <p>This Privacy Policy explains how the <strong>Kıssadan Öğren</strong> mobile application (<code>com.kissadanogren.app</code>) handles and protects user information. By using the app, you agree to the practices described in this policy.</p>
+        <p>Kıssadan Öğren is built with a privacy-first, local-first architecture. We do not require account registration and do not collect your full name, email address, phone number, contacts, or photo library.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">02</span> Data Stored Locally on Your Device</h2>
+        <p>To personalize your experience, the following preferences and progress records are stored <strong>exclusively on your device</strong>:</p>
+        <ul>
+          <li>Optional display name, selected avatar style, and theme/appearance settings,</li>
+          <li>Qur'an bookmarks, hatim tracking, tasbih/dhikr counters, missed prayer logs, and Good Deeds Garden progress,</li>
+          <li>Local scores and progress for educational games (Menzil &amp; Hikmet, Hikmet Kelimesi, Elif-Ba, and quizzes).</li>
+        </ul>
+        <p>None of this data is transmitted to our servers. Clearing the app's storage or uninstalling the app permanently removes all locally stored records.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">03</span> Location &amp; Sensor Permissions</h2>
+        <p>Location access (approximate or precise) is used solely to power core utility features:</p>
+        <ul>
+          <li>Calculating accurate local prayer times and timetables (imsakiye),</li>
+          <li>Determining Qibla direction and distance to the Kaaba (together with your device's compass sensor),</li>
+          <li>Showing nearby mosques and launching navigation in your preferred map app when requested.</li>
+        </ul>
+        <p>Granting location permission is optional—you may select your city manually at any time. We do not store, track, or sell your location history.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">04</span> Notifications &amp; Alarms</h2>
+        <p>Prayer time alerts, pre-prayer reminders, and home screen widget updates are scheduled locally on your device. You may disable notifications or alarms anytime from app settings or your device's system settings.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">05</span> Third-Party Services &amp; Advertising</h2>
+        <p>To keep the app accessible and reliable, limited interaction with trusted third-party services may occur:</p>
+        <ul>
+          <li><strong>Google AdMob:</strong> Where advertising is enabled in non-sacred sections, Google AdMob may process the device Advertising ID and basic diagnostic/interaction signals under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. <em>Ads are strictly disabled in Qur'an reading, stories, tasbih, Qibla, Islamic Q&amp;A, Focus/Khushu mode, and the Kids Corner.</em></li>
+          <li><strong>Navigation Apps:</strong> Selecting a mosque for directions opens Google Maps or Apple Maps installed on your device.</li>
+          <li><strong>Content Sync &amp; Audio Streaming:</strong> Fetching updated Q&amp;A packs, word puzzles, or Qur'an recitations makes standard content requests without sending personal user data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">06</span> Children's Privacy</h2>
+        <p>Kıssadan Öğren does not knowingly collect personal information from children under the age of 13. The in-app Kids Corner provides a strictly ad-free educational experience. If you believe a child has provided personal data, please contact us immediately.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">07</span> Data Security &amp; Your Rights (GDPR / KVKK)</h2>
+        <p>Because we do not maintain user accounts or store your personal records on external servers, you maintain direct control over your data on your device. You may opt out of ad personalization or reset your Advertising ID at any time through your Android/iOS device settings (<em>Privacy &rarr; Ads</em>).</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="sec-num">08</span> Policy Updates &amp; Contact</h2>
+        <p>We may update this Privacy Policy from time to time. Any revisions will be posted on this page with an updated "Last Updated" date.</p>
+        <p>If you have any questions or privacy requests, please contact us:</p>
+        <div class="contact-box">
+          <strong>Developer:</strong> Kıssadan Öğren / Ali Ramazan Taşkın<br />
+          <strong>Email:</strong> <a href="mailto:kissadaogren@gmail.com">kissadaogren@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Kıssadan Öğren &middot; All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(function (el) {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
